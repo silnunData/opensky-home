@@ -1,0 +1,156 @@
+{
+  "profiles": {
+    "opensky-setup": {
+      "title": "연결과 권한 확인",
+      "example": "마이크가 안 돼. 이 창만 공유하고 싶어.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_diagnose",
+        "opensky_scope",
+        "opensky_settings"
+      ]
+    },
+    "opensky-screen": {
+      "title": "화면 읽기",
+      "example": "이 경고가 무슨 뜻이야?",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_zoom",
+        "opensky_wait",
+        "opensky_ui_tree"
+      ]
+    },
+    "opensky-guide": {
+      "title": "버튼 위치 안내",
+      "example": "저장 버튼이 어디야? 표시만 해 줘.",
+      "tools": [
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_zoom",
+        "opensky_highlight",
+        "opensky_numbers",
+        "opensky_choose_number",
+        "opensky_status",
+        "opensky_cancel"
+      ]
+    },
+    "opensky-desktop": {
+      "title": "앱 조작",
+      "example": "계산기를 열어 줘. 이 창에서 다음 탭으로 이동해 줘.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_wait",
+        "opensky_open",
+        "opensky_move",
+        "opensky_click",
+        "opensky_scroll",
+        "opensky_press",
+        "opensky_type",
+        "opensky_status",
+        "opensky_cancel",
+        "opensky_window_list",
+        "opensky_window_focus",
+        "opensky_window_move",
+        "opensky_window_resize",
+        "opensky_window_state",
+        "opensky_ui_tree",
+        "opensky_drag",
+        "opensky_multi_select",
+        "opensky_multi_edit"
+      ]
+    },
+    "opensky-voice": {
+      "title": "음성 명령과 대화",
+      "example": "지금부터 말로 지시할게.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_scope",
+        "opensky_voice",
+        "opensky_assist",
+        "opensky_status",
+        "opensky_cancel"
+      ]
+    },
+    "opensky-capture": {
+      "title": "화면 복사와 녹화",
+      "example": "그래프 부분만 복사해 줘. 5초만 녹화해 줘.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_capture",
+        "opensky_record",
+        "opensky_status",
+        "opensky_cancel"
+      ]
+    },
+    "opensky-browser": {
+      "title": "격리 브라우저",
+      "example": "로그인하지 않은 임시 창에서 이 사이트 폼을 채워 줘.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_browser_open",
+        "opensky_browser_action",
+        "opensky_browser_close",
+        "opensky_status",
+        "opensky_cancel"
+      ]
+    },
+    "opensky-workflow-author": {
+      "title": "반복 작업 만들기",
+      "example": "매번 하는 찾기 순서를 익혀서 저장해 줘.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_list_workflows",
+        "opensky_learn_workflow",
+        "opensky_save_workflow",
+        "opensky_delete_workflow",
+        "opensky_status",
+        "opensky_cancel"
+      ]
+    },
+    "opensky-workflow-run": {
+      "title": "저장된 절차 실행",
+      "example": "저장한 찾기 작업을 A17로 실행해 줘.",
+      "tools": [
+        "opensky_list_workflows",
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_prepare_workflow",
+        "opensky_run",
+        "opensky_wait",
+        "opensky_status",
+        "opensky_cancel"
+      ]
+    },
+    "opensky-handoff": {
+      "title": "웹과 PC 사이의 인계",
+      "example": "웹에서 조회한 결과를 파일로 저장하고 PC에서 확인해 줘.",
+      "tools": [
+        "opensky_capabilities",
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_highlight",
+        "opensky_status",
+        "opensky_cancel",
+        "opensky_clipboard"
+      ]
+    },
+    "opensky-recovery": {
+      "title": "중지와 이어하기",
+      "example": "지금 멈춰. 어디까지 됐어? 일시 정지한 작업을 이어가 줘.",
+      "tools": [
+        "opensky_cancel",
+        "opensky_status",
+        "opensky_capabilities",
+        "opensky_scope",
+        "opensky_inspect",
+        "opensky_resume"
+      ]
+    }
+  }
+}

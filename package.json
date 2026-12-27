@@ -1,0 +1,30 @@
+{
+  "name": "opensky-home",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local OpenSky MCP server and skills for Windows",
+  "license": "MIT",
+  "main": "src/server.cjs",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "start": "node src/server.cjs",
+    "test": "node --test test/*.cjs",
+    "setup": "node scripts/build.cjs",
+    "config": "node scripts/config.cjs",
+    "smoke": "node scripts/smoke.cjs",
+    "models": "node upstream/scripts/whisper.js && node upstream/scripts/llama.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@tesseract.js-data/eng": "1.0.0",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "electron": "45.7.0",
+    "electron-updater": "6.8.11",
+    "koffi": "3.5.0",
+    "tesseract-wasm": "0.11.0",
+    "ws": "8.23.2"
+  }
+}
